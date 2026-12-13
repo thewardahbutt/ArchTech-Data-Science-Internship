@@ -58,10 +58,6 @@ Results:
 
 The model explained approximately 98.01% of the variation in the test data.
 
-Prediction Graph:
-
-View Stock Price Prediction Project
-
 ⸻
 
 Learning Outcomes
