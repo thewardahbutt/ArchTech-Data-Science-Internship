@@ -31,7 +31,51 @@ Model Accuracy: 80.45%
 
 Objective: Analyze historical stock market data and develop a machine learning model to predict stock prices.
 
-Project in progress.
+Technologies:
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Scikit-learn
+* yfinance
+
+Work Performed:
+
+* Collected five years of historical Apple stock data.
+* Explored the dataset and checked for missing values.
+* Prepared the Date, Previous Close, and Close columns.
+* Created a Previous_Close feature.
+* Divided the data chronologically into 80% training and 20% testing sets.
+* Trained a Linear Regression model.
+* Compared actual and predicted stock prices through visualization.
+
+Results:
+
+* MAE: 3.4579
+* RMSE: 4.7757
+* R²: 0.9801
+
+The model explained approximately 98.01% of the variation in the test data.
+
+Prediction Graph:
+
+View Stock Price Prediction Project
+
+⸻
+
+Learning Outcomes
+
+Through these projects, I gained practical experience in:
+
+* Data collection and preprocessing.
+* Handling missing values.
+* Exploratory data analysis.
+* Machine Learning model development.
+* Model evaluation and visualization.
+* Python programming and troubleshooting.
+
+These projects helped strengthen my foundational understanding of Data Science and Machine Learning.
 
 About
 
